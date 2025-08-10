@@ -1,0 +1,20 @@
+# Simplified solubility: insoluble or sparingly soluble pairs
+insoluble_pairs:
+  - [Ag+, Cl-]
+  - [Ag+, Br-]
+  - [Ag+, I-]
+  - [Pb2+, Cl-]
+  - [Pb2+, Br-]
+  - [Pb2+, I-]
+  - [Ba2+, SO4^2-]
+  - [Ca2+, CO3^2-]
+  - [Ba2+, CO3^2-]
+  - [Ag+, PO4^3-]
+  - [Ag+, CO3^2-]
+soluble_cations:
+  - Na+
+  - K+
+  - NH4+
+soluble_anions:
+  - NO3-
+  - ClO4-

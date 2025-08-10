@@ -1,0 +1,15 @@
+# Standard reduction potentials E° (V) vs SHE, 25 C
+# Note: Qualitative use only in this project
+potentials:
+  "2H+ + 2e- -> H2": 0.00
+  "Na+ + e- -> Na": -2.71
+  "K+ + e- -> K": -2.93
+  "Mg2+ + 2e- -> Mg": -2.37
+  "Zn2+ + 2e- -> Zn": -0.76
+  "Fe2+ + 2e- -> Fe": -0.44
+  "Cu2+ + 2e- -> Cu": 0.34
+  "Ag+ + e- -> Ag": 0.80
+  "Cl2 + 2e- -> 2Cl-": 1.36
+  "Br2 + 2e- -> 2Br-": 1.07
+  "I2 + 2e- -> 2I-": 0.54
+  "MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O": 1.51

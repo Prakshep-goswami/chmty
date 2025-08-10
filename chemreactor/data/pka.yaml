@@ -1,0 +1,30 @@
+# Minimal pKa data (aqueous, 25 C). Use cautiously for qualitative comparisons.
+acids:
+  HCl: -6.3
+  HBr: -9.0
+  HI: -10.0
+  HNO3: -1.4
+  H2SO4: -3.0
+  HClO4: -10.0
+  HF: 3.2
+  CH3COOH: 4.76
+  H2CO3: 6.4
+  NH4+: 9.25
+bases:
+  NH3: 9.25
+  H2O: 15.7
+  CH3O-: 15.5
+  OH-: 15.7
+  O2-: 29.0
+strong_acids:
+  - HCl
+  - HBr
+  - HI
+  - HNO3
+  - H2SO4
+  - HClO4
+strong_bases:
+  - NaOH
+  - KOH
+  - Ca(OH)2
+  - Ba(OH)2
